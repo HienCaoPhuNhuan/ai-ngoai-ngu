@@ -5,7 +5,7 @@ ThS. Cao Nguyễn Nam Hiền · Talkshow ngày 24/12/2026 · Khoa Ngoại ngữ,
 Mở index.html trực tiếp bằng Chrome hoặc Edge. Dùng ← → hoặc mục lục. Ghi chú mở trên cùng màn hình chiếu. Ví dụ dựng sẵn, không gọi API. Cần Internet khi mở dịch vụ ngoài. Để triển khai Pages, chọn Settings → Pages → Deploy from a branch → main → / (root).
 
 ## Mạch 20 phút
-Mở bài 1 phút, chọn bản dịch 2, công dụng 1, công cụ 2, giao tiếp 2, email 3, thuật ngữ 2, phỏng vấn 2, bảo mật 2, kiểm tra 2, kết 1. Chỉnh nội dung trong pages() của index.html. Thay đổi ngôn ngữ được giữ khi chuyển trang trong phiên.
+16 màn hình. Mở bài và email 2 phút, con người và LLM 3, thử thách ngữ cảnh và kiểm nguồn 4, phản biện hai chiều 2, ứng dụng và luyện tập 7, bảo mật và kết 2. Chỉnh trong original() và pages(). Biểu đồ dùng dữ liệu giả định. Mã QR dẫn về repo. Bấm “Lượt tiếp theo” ở màn hình 7 để đi qua năm lượt trước khi chuyển trang.
 
 ## Gợi ý phiên đối thoại trước chuyên đề
 **Câu 8.** Tôi sẽ dành hai tháng đầu học bảng tính để lọc đơn và phát hiện dữ liệu bất thường. Hai tháng tiếp theo, tập soạn tài liệu cộng tác có theo dõi chỉnh sửa. Hai tháng cuối, tập giao việc cho AI và đối chiếu kết quả với nguồn. Hãy ghép ba kỹ năng thành một hồ sơ mẫu gồm bảng đơn hàng giả định, email song ngữ và nhật ký sửa lỗi. Các bạn có thể tìm hiểu vị trí hỗ trợ khách hàng, kiểm thử bản địa hóa hoặc viết tài liệu sản phẩm. Yêu cầu lập trình tùy vị trí.
